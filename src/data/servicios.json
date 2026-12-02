@@ -1,0 +1,701 @@
+{
+  "fuente": {
+    "nombre": "Booksy — MB Makeup&Beauty",
+    "url": "https://booksy.com/es-es/177069_mb-makeup-beauty_salon-de-unas_26690_san-roque",
+    "consultado": "2026-12-02",
+    "nota": "Precios y duraciones copiados de Booksy en la fecha indicada. 'precioDesde: true' corresponde a los precios con '+' en Booksy. 'imagen: null' = se muestra una ilustración provisional."
+  },
+  "bloques": [
+    {
+      "id": "maquillaje",
+      "nombre": "Maquillaje",
+      "marcapaginas": "Maquillaje",
+      "subtitulo": "make up",
+      "icono": "pintalabios",
+      "secciones": [
+        {
+          "nombre": "Maquillaje",
+          "servicios": [
+            {
+              "id": "maquillaje",
+              "nombre": "Maquillaje",
+              "precio": 50,
+              "precioDesde": true,
+              "duracion": "1h 30min",
+              "imagen": null
+            },
+            {
+              "id": "maquillaje-peinado",
+              "nombre": "Maquillaje y peinado",
+              "precio": 80,
+              "precioDesde": false,
+              "duracion": "2h",
+              "imagen": null
+            }
+          ]
+        },
+        {
+          "nombre": "Cursos de maquillaje",
+          "servicios": [
+            {
+              "id": "curso-automaquillaje",
+              "nombre": "Curso de automaquillaje",
+              "precio": 120,
+              "precioDesde": false,
+              "duracion": "3h",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manicura",
+      "nombre": "Manicura",
+      "marcapaginas": "Manicura",
+      "subtitulo": "nails",
+      "icono": "esmalte",
+      "secciones": [
+        {
+          "nombre": "Manicura",
+          "servicios": [
+            {
+              "id": "manicura-semipermanente",
+              "nombre": "Manicura semipermanente",
+              "precio": 25,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "manicura-refuerzo",
+              "nombre": "Manicura refuerzo",
+              "precio": 30,
+              "precioDesde": false,
+              "duracion": "1h 15min",
+              "imagen": null
+            },
+            {
+              "id": "manicura-clasica",
+              "nombre": "Manicura clásica",
+              "precio": 20,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "manicura-gel-primera-puesta",
+              "nombre": "Manicura gel primera puesta",
+              "precio": 60,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            },
+            {
+              "id": "unas-gel",
+              "nombre": "Uñas de gel",
+              "precio": 40,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            },
+            {
+              "id": "unas-gel-extension",
+              "nombre": "Uñas de gel con extensión",
+              "precio": 60,
+              "precioDesde": false,
+              "duracion": "2h",
+              "imagen": null
+            },
+            {
+              "id": "gel-dual-system",
+              "nombre": "Gel Dual System",
+              "precio": 65,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            },
+            {
+              "id": "diseno-manicura",
+              "nombre": "Diseño manicura",
+              "precio": 5,
+              "precioDesde": true,
+              "duracion": "15min",
+              "imagen": null
+            },
+            {
+              "id": "reparacion-una",
+              "nombre": "Reparación uña",
+              "precio": 5,
+              "precioDesde": false,
+              "duracion": "10min",
+              "imagen": null
+            },
+            {
+              "id": "retirada-esmalte-gel",
+              "nombre": "Retirada de esmalte o gel",
+              "precio": 10,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedicura",
+      "nombre": "Pedicura",
+      "marcapaginas": "Pedicura",
+      "subtitulo": "feet care",
+      "icono": "flor",
+      "secciones": [
+        {
+          "nombre": "Pedicura",
+          "servicios": [
+            {
+              "id": "pedicura-clasica",
+              "nombre": "Pedicura clásica",
+              "precio": 25,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pedicura-semipermanente",
+              "nombre": "Pedicura semipermanente",
+              "precio": 30,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pedicura-spa",
+              "nombre": "Pedicura spa",
+              "precio": 40,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "limar-pintar-semipermanente-pies",
+              "nombre": "Limar y pintar semipermanente pies",
+              "precio": 15,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mirada",
+      "nombre": "Cejas y pestañas",
+      "marcapaginas": "Cejas y pestañas",
+      "subtitulo": "mirada",
+      "icono": "ojo",
+      "secciones": [
+        {
+          "nombre": "Mirada",
+          "servicios": [
+            {
+              "id": "diseno-cejas-depilacion",
+              "nombre": "Diseño de cejas + depilación",
+              "precio": 15,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "diseno-cejas-depilacion-henna",
+              "nombre": "Diseño de cejas, depilación y henna",
+              "precio": 20,
+              "precioDesde": false,
+              "duracion": "45min",
+              "imagen": null
+            },
+            {
+              "id": "laminado-cejas-coreano",
+              "nombre": "Laminado de cejas coreano",
+              "precio": 40,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "lifting-pestanas-coreano",
+              "nombre": "Lifting de pestañas coreano",
+              "precio": 40,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "tinte-pestanas",
+              "nombre": "Tinte de pestañas",
+              "precio": 10,
+              "precioDesde": false,
+              "duracion": "15min",
+              "imagen": null
+            },
+            {
+              "id": "extension-pestanas-pelo-a-pelo",
+              "nombre": "Extensión de pestañas pelo a pelo (primera puesta)",
+              "precio": 50,
+              "precioDesde": false,
+              "duracion": "2h",
+              "imagen": null
+            },
+            {
+              "id": "extension-pestanas-volumen-ruso",
+              "nombre": "Extensión de pestañas volumen ruso (primera puesta)",
+              "precio": 60,
+              "precioDesde": false,
+              "duracion": "2h",
+              "imagen": null
+            },
+            {
+              "id": "relleno-pestanas-pelo-a-pelo",
+              "nombre": "Relleno pestañas pelo a pelo",
+              "precio": 30,
+              "precioDesde": false,
+              "duracion": "1h 15min",
+              "imagen": null
+            },
+            {
+              "id": "relleno-pestanas-volumen",
+              "nombre": "Relleno pestañas volumen",
+              "precio": 35,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faciales",
+      "nombre": "Faciales",
+      "marcapaginas": "Faciales",
+      "subtitulo": "skin care",
+      "icono": "rostro",
+      "secciones": [
+        {
+          "nombre": "Faciales",
+          "servicios": [
+            {
+              "id": "limpieza-facial-hydrafacial",
+              "nombre": "Limpieza facial profunda (Hydrafacial)",
+              "precio": 80,
+              "precioDesde": true,
+              "duracion": "1h 30min",
+              "imagen": null
+            },
+            {
+              "id": "limpieza-facial-hydrafacial-dermapen",
+              "nombre": "Limpieza facial (Hydrafacial + Dermapen)",
+              "precio": 100,
+              "precioDesde": true,
+              "duracion": "2h",
+              "imagen": null
+            },
+            {
+              "id": "tratamiento-facial-is-clinical",
+              "nombre": "Tratamiento facial (iS Clinical)",
+              "precio": 120,
+              "precioDesde": true,
+              "duracion": "2h",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labios-micro",
+      "nombre": "Labios y micropigmentación",
+      "marcapaginas": "Labios",
+      "subtitulo": "lips & brows",
+      "icono": "labios",
+      "secciones": [
+        {
+          "nombre": "Labios",
+          "servicios": [
+            {
+              "id": "hydralips",
+              "nombre": "Hydralips",
+              "precio": 140,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            }
+          ]
+        },
+        {
+          "nombre": "Micropigmentación",
+          "servicios": [
+            {
+              "id": "micropigmentacion-cejas",
+              "nombre": "Micropigmentación de cejas",
+              "precio": 250,
+              "precioDesde": true,
+              "duracion": "2h",
+              "imagen": null
+            },
+            {
+              "id": "micropigmentacion-labios",
+              "nombre": "Micropigmentación de labios",
+              "precio": 200,
+              "precioDesde": true,
+              "duracion": "2h",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depilacion",
+      "nombre": "Depilación",
+      "marcapaginas": "Depilación",
+      "subtitulo": "facial",
+      "icono": "hoja",
+      "secciones": [
+        {
+          "nombre": "Depilación",
+          "diseno": "lista",
+          "servicios": [
+            {
+              "id": "depilacion-cejas",
+              "nombre": "Depilación cejas",
+              "precio": 10,
+              "precioDesde": false,
+              "duracion": "15min",
+              "imagen": null
+            },
+            {
+              "id": "depilacion-labio",
+              "nombre": "Depilación labio",
+              "precio": 5,
+              "precioDesde": false,
+              "duracion": "15min",
+              "imagen": null
+            },
+            {
+              "id": "depilacion-menton-patillas",
+              "nombre": "Depilación mentón o patillas",
+              "precio": 8,
+              "precioDesde": false,
+              "duracion": "15min",
+              "imagen": null
+            },
+            {
+              "id": "depilacion-facial",
+              "nombre": "Depilación facial",
+              "precio": 15,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laser",
+      "nombre": "Depilación láser",
+      "marcapaginas": "Láser",
+      "subtitulo": "laser",
+      "icono": "destello",
+      "secciones": [
+        {
+          "nombre": "Láser mujer",
+          "diseno": "lista",
+          "servicios": [
+            {
+              "id": "laser-mujer-axilas",
+              "nombre": "Axilas",
+              "precio": 25,
+              "precioDesde": false,
+              "duracion": "15min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-labio-superior",
+              "nombre": "Labio superior",
+              "precio": 15,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-menton",
+              "nombre": "Mentón",
+              "precio": 15,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-linea-alba",
+              "nombre": "Línea alba",
+              "precio": 15,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-bikini",
+              "nombre": "Bikini",
+              "precio": 25,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-bikini-hollywood",
+              "nombre": "Bikini Hollywood",
+              "precio": 35,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-gluteos",
+              "nombre": "Glúteos",
+              "precio": 35,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-medios-brazos",
+              "nombre": "Medios brazos",
+              "precio": 30,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-brazos-completos",
+              "nombre": "Brazos completos",
+              "precio": 45,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-medias-piernas",
+              "nombre": "Medias piernas",
+              "precio": 55,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-mujer-piernas-completas",
+              "nombre": "Piernas completas",
+              "precio": 95,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            }
+          ]
+        },
+        {
+          "nombre": "Packs láser mujer",
+          "diseno": "lista",
+          "servicios": [
+            {
+              "id": "pack-laser-mujer-basico",
+              "nombre": "Pack básico",
+              "descripcion": "Axilas y bikini Hollywood",
+              "precio": 50,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pack-laser-mujer-facial",
+              "nombre": "Pack facial completo",
+              "descripcion": "Labio superior, mentón y patillas",
+              "precio": 40,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pack-laser-mujer-premium",
+              "nombre": "Pack premium",
+              "descripcion": "Piernas completas, bikini y axilas",
+              "precio": 120,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pack-laser-mujer-cuerpo",
+              "nombre": "Pack cuerpo completo",
+              "precio": 180,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            }
+          ]
+        },
+        {
+          "nombre": "Láser hombre",
+          "diseno": "lista",
+          "servicios": [
+            {
+              "id": "laser-hombre-axilas",
+              "nombre": "Axilas",
+              "precio": 30,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-barba-cuello",
+              "nombre": "Barba / cuello",
+              "precio": 30,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-hombros",
+              "nombre": "Hombros",
+              "precio": 35,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-abdomen",
+              "nombre": "Abdomen",
+              "precio": 45,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-pecho",
+              "nombre": "Pecho",
+              "precio": 55,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-brazos-completos",
+              "nombre": "Brazos completos",
+              "precio": 55,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-espalda",
+              "nombre": "Espalda",
+              "precio": 65,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            },
+            {
+              "id": "laser-hombre-piernas-completas",
+              "nombre": "Piernas completas",
+              "precio": 110,
+              "precioDesde": false,
+              "duracion": "30min",
+              "imagen": null
+            }
+          ]
+        },
+        {
+          "nombre": "Packs láser hombre",
+          "diseno": "lista",
+          "servicios": [
+            {
+              "id": "pack-laser-hombre-espalda",
+              "nombre": "Pack espalda",
+              "descripcion": "Espalda, hombros y nuca",
+              "precio": 80,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pack-laser-hombre-torso",
+              "nombre": "Pack torso",
+              "descripcion": "Pecho, abdomen y hombros",
+              "precio": 95,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pack-laser-hombre-cuerpo",
+              "nombre": "Pack cuerpo completo",
+              "descripcion": "Torso, espalda, axilas, brazos y piernas",
+              "precio": 200,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "packs",
+      "nombre": "Packs y bonos",
+      "marcapaginas": "Packs",
+      "subtitulo": "special",
+      "icono": "regalo",
+      "secciones": [
+        {
+          "nombre": "Packs y bonos",
+          "servicios": [
+            {
+              "id": "pack-lifting-laminado",
+              "nombre": "Pack lifting y laminado",
+              "precio": 55,
+              "precioDesde": false,
+              "duracion": "1h",
+              "imagen": null
+            },
+            {
+              "id": "pack-hydralips-lifting",
+              "nombre": "Pack Hydralips y lifting de pestañas",
+              "descripcion": "Incluye Hydralips y lifting de pestañas coreano. Oferta desde el 15 de agosto al 15 de septiembre.",
+              "precio": 90,
+              "precioDesde": false,
+              "duracion": "2h 30min",
+              "imagen": null
+            },
+            {
+              "id": "bono-hydrafacial-3",
+              "nombre": "Bono Hydrafacial 3 sesiones",
+              "precio": 195,
+              "precioDesde": false,
+              "duracion": "1h 30min",
+              "imagen": null
+            },
+            {
+              "id": "pack-micropigmentacion-cejas-labios",
+              "nombre": "Pack micropigmentación cejas y labios",
+              "precio": 320,
+              "precioDesde": false,
+              "duracion": "4h 30min",
+              "imagen": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

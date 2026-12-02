@@ -1,0 +1,20 @@
+{
+  "name": "mb-makeup-beauty",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check:datos": "node tools/comprobar-servicios.mjs"
+  },
+  "dependencies": {
+    "@astrojs/vue": "7.1.6",
+    "@fontsource/allura": "5.3.0",
+    "@fontsource/cormorant-garamond": "5.3.0",
+    "@fontsource/jost": "5.3.0",
+    "astro": "7.4.14",
+    "vue": "3.5.46"
+  }
+}
