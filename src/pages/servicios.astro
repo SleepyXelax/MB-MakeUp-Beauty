@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import LibroServicios from '../components/LibroServicios.vue';
+import datos from '../data/servicios.json';
+---
+
+<Base
+  titulo="Carta de servicios · MB Makeup&Beauty"
+  descripcion="Maquillaje, manicura, pedicura, cejas y pestañas, faciales y depilación láser en Pueblo Nuevo (San Roque)."
+>
+  <main>
+    <h1 class="sr">Carta de servicios de MB Makeup&Beauty</h1>
+    <LibroServicios client:load datos={datos} />
+  </main>
+</Base>
+
+<style>
+  main { padding: 1.25rem 0 2rem; display: flex; justify-content: center; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
