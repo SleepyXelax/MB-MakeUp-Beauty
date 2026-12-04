@@ -51,7 +51,7 @@ pnpm test:reglas      # reglas de Firestore con el emulador
 Sin configuración, la web funciona en **modo demostración**: catálogo de ejemplo, cuenta y panel con datos
 ficticios, y sin pagos. Para conectarla de verdad:
 
-1. Crea los proyectos de Firebase (pruebas y producción) y pon sus ids en `.firebaserc` (ahora `PENDIENTE`).
+1. Proyecto de Firebase: `mb-makeupandbeauty` (ya en `.firebaserc`). Falta uno de pruebas (decisión 0002 del Kit).
 2. Copia `web/.env.ejemplo` a `web/.env` con la configuración web de Firebase.
 3. Copia `functions/.env.ejemplo` a `functions/.env.<id-del-proyecto>` con el código de comercio de SumUp.
 4. Guarda la clave de SumUp en Secret Manager: `firebase functions:secrets:set SUMUP_API_KEY` (lo hace Sleepy).
