@@ -1,0 +1,24 @@
+{
+  "name": "@mb/functions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend de MB (Cloud Functions en Node): reservas, pedidos, pagos con SumUp y panel de administraci\u00f3n.",
+  "type": "module",
+  "main": "lib/index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "build": "node construir.mjs",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "firebase-admin": "14.5.1",
+    "firebase-functions": "7.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "esbuild": "0.27.2",
+    "typescript": "5.9.3"
+  }
+}

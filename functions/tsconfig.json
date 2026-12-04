@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@mb/modelo": ["../modelo/src/index.ts"],
+      "@kit/nucleo": ["../paquetes/nucleo/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "../modelo/src/**/*.ts", "../paquetes/nucleo/src/**/*.ts"],
+  "exclude": ["**/*.test.ts"]
+}

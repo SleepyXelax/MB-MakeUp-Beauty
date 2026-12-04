@@ -1,0 +1,55 @@
+---
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource/jost/400.css';
+import '@fontsource/jost/600.css';
+import '@fontsource/allura/400.css';
+import '../styles/global.css';
+import Cabecera from '../components/sitio/Cabecera.astro';
+import BarraRedes from '../components/sitio/BarraRedes.astro';
+import { negocio } from '../data/negocio';
+
+interface Props {
+  titulo?: string;
+  descripcion: string;
+  /** Ruta de la sección (para marcar el menú). */
+  actual: string;
+  /** Páginas privadas (cuenta, admin, pago): fuera de Google. */
+  privada?: boolean;
+}
+const { titulo, descripcion, actual, privada = false } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · ${negocio.nombre}` : `${negocio.nombre} · ${negocio.firma}`;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <!-- viewport-fit=cover: ocupa toda la pantalla del iPhone; las zonas seguras se respetan en CSS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    {privada && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={new URL(actual, Astro.site)} />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="theme-color" content="#a28f82" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/img/logo-mb.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="/img/icono-180.png" />
+    <meta name="apple-mobile-web-app-title" content="MB Beauty" />
+  </head>
+  <body>
+    <div class="sitio">
+      <a class="saltar" href="#contenido">Saltar al contenido</a>
+      <Cabecera actual={actual} />
+      <main id="contenido">
+        <slot />
+      </main>
+      <BarraRedes />
+    </div>
+  </body>
+</html>

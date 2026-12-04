@@ -1,0 +1,113 @@
+---
+/**
+ * Cabecera fija. En móvil, el menú es un <details> (funciona incluso sin JavaScript);
+ * a partir de 56 rem los enlaces se muestran en línea.
+ */
+import { negocio } from '../../data/negocio';
+
+interface Props {
+  actual: string;
+}
+const { actual } = Astro.props;
+const enlaces = [
+  { href: '/servicios/', texto: 'Servicios' },
+  { href: '/formaciones/', texto: 'Formaciones' },
+  { href: '/tienda/', texto: 'Tienda' },
+  { href: '/preguntas-frecuentes/', texto: 'Preguntas' },
+];
+---
+
+<header class="cabecera">
+  <div class="cabecera__fila">
+    <a class="cabecera__marca" href="/" aria-label={`${negocio.nombre}, inicio`}>
+      <img src="/img/logo-mb.webp" alt="" width="40" height="40" />
+      <span>{negocio.nombre}</span>
+    </a>
+
+    <nav class="cabecera__nav" aria-label="Principal">
+      <ul class="enlaces">
+        {
+          enlaces.map((e) => (
+            <li>
+              <a href={e.href} aria-current={actual === e.href ? 'page' : undefined}>
+                {e.texto}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <details class="menu">
+        <summary aria-label="Menú">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </summary>
+        <ul>
+          {
+            enlaces.map((e) => (
+              <li>
+                <a href={e.href} aria-current={actual === e.href ? 'page' : undefined}>
+                  {e.texto}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </details>
+    </nav>
+
+    <a class="cabecera__cuenta" href="/cuenta/" aria-label="Mi cuenta" aria-current={actual === '/cuenta/' ? 'page' : undefined}>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" /></svg>
+      <span>Mi cuenta</span>
+    </a>
+  </div>
+</header>
+
+<style>
+  .cabecera {
+    position: sticky; top: 0; z-index: 30;
+    padding-top: var(--seguro-arriba);
+    background: rgb(247 243 239 / 0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--linea);
+  }
+  .cabecera__fila {
+    display: flex; align-items: center; gap: 0.5rem; min-height: var(--alto-cabecera);
+    padding-inline: calc(0.75rem + var(--seguro-izq)) calc(0.75rem + var(--seguro-der));
+    max-width: 72rem; margin-inline: auto;
+  }
+  .cabecera__marca { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; margin-right: auto; min-height: 44px; }
+  .cabecera__marca img { width: 40px; height: 40px; border-radius: 50%; background: var(--taupe-logo); }
+  .cabecera__marca span { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; white-space: nowrap; }
+  svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+  .cabecera__cuenta {
+    order: 2; display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; min-width: 44px;
+    justify-content: center; text-decoration: none; border-radius: 99em; padding: 0 0.6rem;
+  }
+  .cabecera__cuenta span { font-size: 0.9rem; white-space: nowrap; }
+  /* En móviles estrechos, solo el icono (la etiqueta accesible sigue en aria-label) */
+  @media (max-width: 30rem) {
+    .cabecera__cuenta span { display: none; }
+  }
+  .cabecera__cuenta[aria-current='page'] { background: var(--crema-oscuro); }
+  .cabecera__nav { order: 3; }
+  .menu summary {
+    list-style: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu[open] summary { background: var(--crema-oscuro); }
+  .menu ul {
+    position: absolute; left: 0; right: 0; top: 100%; margin: 0; padding: 0.5rem 1rem 1rem; list-style: none;
+    background: var(--crema-claro); border-bottom: 1px solid var(--linea); box-shadow: var(--sombra);
+  }
+  .menu a { display: block; padding: 0.85rem 0.5rem; text-decoration: none; font-size: 1.1rem; border-bottom: 1px solid var(--linea); }
+  .menu a[aria-current='page'] { color: var(--oliva); font-weight: 600; }
+  @media (max-width: 21rem) {
+    .cabecera__marca span { display: none; }
+  }
+  .enlaces { display: none; }
+  @media (min-width: 56rem) {
+    .cabecera__nav { order: 1; }
+    .menu { display: none; }
+    .enlaces { display: flex; gap: 0.25rem; list-style: none; margin: 0; padding: 0; }
+    .enlaces a { display: block; padding: 0.6rem 0.8rem; text-decoration: none; font-size: 0.95rem; border-radius: 99em; }
+    .enlaces a[aria-current='page'] { background: var(--crema-oscuro); }
+  }
+</style>

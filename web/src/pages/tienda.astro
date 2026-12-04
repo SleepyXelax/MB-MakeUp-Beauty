@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import Tienda from '../components/catalogo/Tienda.vue';
+import { productosEjemplo } from '../data/productos';
+---
+
+<Base titulo="Tienda" descripcion="Merch y tarjetas regalo de MB Makeup&Beauty." actual="/tienda/">
+  <div class="ancho pagina">
+    <h1>Tienda</h1>
+    <p class="entradilla">Lleva MB contigo. Recogida en el salón.</p>
+    <Tienda client:visible semilla={productosEjemplo} />
+  </div>
+</Base>

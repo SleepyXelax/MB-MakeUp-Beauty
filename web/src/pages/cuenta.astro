@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import AreaCliente from '../components/cuenta/AreaCliente.vue';
+import datos from '../data/servicios.json';
+import type { CatalogoServicios } from '@mb/modelo';
+---
+
+<Base titulo="Mi cuenta" descripcion="Tus tratamientos, sugerencias y datos." actual="/cuenta/" privada>
+  <div class="ancho pagina">
+    <AreaCliente client:only="vue" catalogo={datos as CatalogoServicios} />
+  </div>
+</Base>

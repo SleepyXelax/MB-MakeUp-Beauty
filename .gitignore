@@ -4,3 +4,13 @@ dist/
 .env
 .env.*
 .DS_Store
+
+# Ejemplos de configuración (sin secretos) sí se suben
+!.env.ejemplo
+!**/.env.ejemplo
+
+# Firebase y Functions
+functions/lib/
+*-debug.log
+.firebase/
+.secret.local

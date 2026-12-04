@@ -1,0 +1,8 @@
+{
+  "name": "@kit/nucleo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Utilidades sin dependencias de interfaz: fechas en Europe/Madrid y dinero en céntimos.",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" }
+}

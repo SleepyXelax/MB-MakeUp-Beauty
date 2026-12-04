@@ -1,0 +1,104 @@
+/* Paleta MB Makeup&Beauty (Colores web/Primarios y Secundarios + logotipo) */
+:root {
+  --taupe: #957d6a;          /* primario */
+  --taupe-logo: #a28f82;     /* fondo del logotipo */
+  --taupe-oscuro: #6f5b4c;
+  --taupe-suave: #c7b6a8;
+  --crema: #ede6e0;          /* primario claro */
+  --crema-claro: #f7f3ef;
+  --crema-oscuro: #ddd1c6;
+  --oliva: #6a7551;          /* secundario */
+  --papel: #fbf8f5;
+  --tinta: #43372f;
+  --linea: #e3d8ce;
+  --libro-fondo: var(--crema);
+
+  --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --sans: 'Jost', system-ui, sans-serif;
+  --script: 'Allura', cursive;
+
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-family: var(--sans);
+  color: var(--tinta);
+  background: radial-gradient(ellipse at 50% 0%, var(--crema-claro), var(--crema) 55%, #e4d9cf);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* ======================================================================
+   Estructura del sitio (móvil primero: Android e iPhone)
+   ====================================================================== */
+:root {
+  --alto-cabecera: 3.5rem;
+  --alto-redes: 3.25rem;
+  /* Zonas seguras del iPhone (muesca y barra de inicio); 0 en el resto */
+  --seguro-arriba: env(safe-area-inset-top, 0px);
+  --seguro-abajo: env(safe-area-inset-bottom, 0px);
+  --seguro-izq: env(safe-area-inset-left, 0px);
+  --seguro-der: env(safe-area-inset-right, 0px);
+  --radio: 0.9rem;
+  --sombra: 0 6px 24px rgb(67 55 47 / 0.12);
+}
+body { line-height: 1.55; font-size: 1.0625rem; }
+/* El pie de redes es fijo: el contenido deja hueco para no quedar tapado */
+.sitio { min-height: 100dvh; display: flex; flex-direction: column; padding-bottom: calc(var(--alto-redes) + var(--seguro-abajo)); }
+.sitio > main { flex: 1; width: 100%; }
+img, svg { max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.1; margin: 0 0 0.5em; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 8vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+h3 { font-size: 1.3rem; }
+:focus-visible { outline: 3px solid var(--oliva); outline-offset: 3px; }
+
+.ancho { width: min(68rem, 100% - 2rem - var(--seguro-izq) - var(--seguro-der)); margin-inline: auto; }
+.pagina { padding-block: 1.5rem 2.5rem; }
+.entradilla { color: var(--taupe-oscuro); max-width: 40rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.saltar { position: absolute; left: 1rem; top: -4rem; z-index: 50; background: var(--tinta); color: var(--crema); padding: 0.75rem 1rem; border-radius: 0.5rem; }
+.saltar:focus { top: calc(0.5rem + var(--seguro-arriba)); }
+
+/* ---------- Botones y formularios (objetivos táctiles de 44 px) ---------- */
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 44px; padding: 0.7rem 1.4rem; border-radius: 99em; border: 1px solid var(--taupe-oscuro);
+  background: var(--taupe-oscuro); color: var(--crema-claro); font: 600 0.95rem/1.2 var(--sans);
+  letter-spacing: 0.04em; text-decoration: none; cursor: pointer; touch-action: manipulation;
+}
+.boton:hover { background: var(--tinta); }
+.boton:disabled { opacity: 0.55; cursor: not-allowed; }
+.boton--suave { background: transparent; color: var(--taupe-oscuro); }
+.boton--suave:hover { background: var(--crema-oscuro); }
+.boton--oliva { background: var(--oliva); border-color: var(--oliva); }
+.boton--ancho { width: 100%; }
+.campo { display: grid; gap: 0.3rem; margin-bottom: 0.9rem; }
+.campo label, .campo .etiqueta { font-weight: 600; font-size: 0.92rem; }
+.campo .opcional { font-weight: 400; color: var(--taupe); }
+/* 16 px como mínimo: evita que Safari en iPhone haga zoom al enfocar el campo */
+input, select, textarea { font: 1rem/1.4 var(--sans); color: var(--tinta); }
+.campo input, .campo select, .campo textarea {
+  width: 100%; min-height: 44px; padding: 0.6rem 0.8rem; border: 1px solid var(--taupe-suave);
+  border-radius: 0.6rem; background: #fff;
+}
+.campo textarea { min-height: 5.5rem; resize: vertical; }
+.campo [aria-invalid='true'] { border-color: #a3392f; }
+.campo .error { color: #a3392f; font-size: 0.88rem; margin: 0; }
+.casilla { display: flex; gap: 0.6rem; align-items: flex-start; margin-bottom: 0.9rem; font-size: 0.92rem; }
+.casilla input { width: 1.4rem; height: 1.4rem; margin: 0.1rem 0 0; flex: none; accent-color: var(--oliva); }
+.aviso { padding: 0.8rem 1rem; border-left: 3px solid var(--oliva); background: var(--crema-claro); border-radius: 0 0.5rem 0.5rem 0; font-size: 0.95rem; }
+.aviso--error { border-color: #a3392f; }
+
+/* ---------- Tarjetas y rejillas ---------- */
+.tarjeta-sitio { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); padding: 1.1rem; box-shadow: var(--sombra); }
+.rejilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); list-style: none; padding: 0; margin: 0; }
+.precio-grande { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; color: var(--taupe-oscuro); }
+.etiqueta-modalidad { display: inline-block; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--oliva); font-weight: 600; }

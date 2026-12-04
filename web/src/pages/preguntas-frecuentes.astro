@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { preguntas } from '../data/faq';
+import { negocio } from '../data/negocio';
+---
+
+<Base titulo="Preguntas frecuentes" descripcion="Reservas, señal, cancelaciones, horario y más." actual="/preguntas-frecuentes/">
+  <div class="ancho pagina">
+    <h1>Preguntas frecuentes</h1>
+    <div class="faq">
+      {
+        preguntas.map((p) => (
+          <details class="tarjeta-sitio">
+            <summary>{p.pregunta}</summary>
+            <p>{p.respuesta}</p>
+          </details>
+        ))
+      }
+    </div>
+    <p class="mas">
+      ¿No encuentras tu respuesta? <a href={negocio.whatsapp} target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .faq { display: grid; gap: 0.6rem; max-width: 44rem; }
+  details { padding: 0; }
+  summary { min-height: 44px; padding: 0.9rem 2.5rem 0.9rem 1rem; cursor: pointer; font-weight: 600; position: relative; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; position: absolute; right: 1rem; top: 50%; translate: 0 -50%; font-size: 1.4rem; color: var(--oliva); }
+  details[open] summary::after { content: '–'; }
+  details p { margin: 0; padding: 0 1rem 1rem; color: var(--taupe-oscuro); }
+  .mas { margin-top: 1.5rem; }
+</style>

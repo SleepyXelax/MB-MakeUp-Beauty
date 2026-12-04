@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import { negocio } from '../data/negocio';
+
+const secciones = [
+  { href: '/servicios/', titulo: 'Servicios', texto: 'Hojea la carta y reserva tu cita', icono: 'M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2zM13 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5z' },
+  { href: '/formaciones/', titulo: 'Formaciones', texto: 'Cursos presenciales, online y 1 a 1', icono: 'M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5' },
+  { href: '/tienda/', titulo: 'Tienda', texto: 'Merch y tarjetas regalo', icono: 'M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2' },
+  { href: '/preguntas-frecuentes/', titulo: 'Preguntas', texto: 'Señal, cancelaciones, horario…', icono: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01' },
+];
+---
+
+<Base descripcion="Salón de belleza en Pueblo Nuevo (San Roque): maquillaje, manicura, pestañas, faciales, láser y formaciones." actual="/">
+  <section class="portada">
+    <img src="/img/logo-mb.webp" alt={`${negocio.nombre} ${negocio.firma}`} width="220" height="220" />
+    <p class="guion">bienvenida</p>
+  </section>
+
+  <nav class="ancho accesos" aria-label="Secciones">
+    <ul>
+      {
+        secciones.map((s) => (
+          <li>
+            <a href={s.href}>
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d={s.icono} />
+              </svg>
+              <span class="t">{s.titulo}</span>
+              <span class="d">{s.texto}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <a class="boton boton--ancho cuenta" href="/cuenta/">Entrar en mi cuenta</a>
+    <p class="direccion">
+      <a href={negocio.mapaUrl} target="_blank" rel="noopener noreferrer">{negocio.direccion}</a><br />
+      Lunes a viernes, 9:00 a 17:00 · <a href="/privacidad/">Privacidad</a>
+    </p>
+  </nav>
+</Base>
+
+<style>
+  .portada { display: grid; justify-items: center; padding: 1.5rem 1rem 0.5rem; background: var(--taupe-logo); }
+  .portada img { width: min(220px, 55vw); height: auto; }
+  .guion { font-family: var(--script); font-size: 2.2rem; color: var(--crema); margin: -0.5rem 0 0.5rem; }
+  .accesos { padding-block: 1.25rem 2rem; }
+  ul { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: 1fr 1fr; }
+  @media (min-width: 48rem) { ul { grid-template-columns: repeat(4, 1fr); } }
+  li a {
+    display: grid; gap: 0.25rem; align-content: start; height: 100%; min-height: 8.5rem; padding: 1rem;
+    background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); box-shadow: var(--sombra); text-decoration: none;
+  }
+  li a:active { transform: scale(0.98); }
+  svg { fill: none; stroke: var(--oliva); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 0.3rem; }
+  .t { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; line-height: 1.1; }
+  .d { font-size: 0.88rem; color: var(--taupe-oscuro); }
+  .cuenta { margin-bottom: 1.25rem; }
+  .direccion { font-size: 0.88rem; color: var(--taupe-oscuro); text-align: center; }
+</style>

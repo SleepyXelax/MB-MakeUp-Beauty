@@ -1,0 +1,26 @@
+---
+// Vuelta desde la página de pago de SumUp. El estado real lo fija el servidor con el aviso de SumUp;
+// aquí solo se informa (la URL de vuelta no es prueba de pago).
+import Base from '../layouts/Base.astro';
+import { negocio } from '../data/negocio';
+---
+
+<Base titulo="Pago" descripcion="Estado de tu pago." actual="/pago/" privada>
+  <div class="ancho pagina centrado">
+    <h1>¡Gracias!</h1>
+    <p class="entradilla">
+      Estamos confirmando tu pago con SumUp. Si se ha completado, te escribiremos por WhatsApp para confirmar el día y la hora de tu cita.
+    </p>
+    <p>Si has cancelado el pago o algo ha fallado, puedes volver a intentarlo o escribirnos.</p>
+    <p class="botones">
+      <a class="boton" href="/servicios/">Volver a servicios</a>
+      <a class="boton boton--suave" href={negocio.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </p>
+  </div>
+</Base>
+
+<style>
+  .centrado { text-align: center; }
+  .centrado .entradilla { margin-inline: auto; }
+  .botones { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; }
+</style>
