@@ -6,6 +6,7 @@
  */
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const PERMITIDAS = new Set(['.html', '.woff', '.css', '.js', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.avif', '.ico', '.woff2', '.txt', '.xml', '.webmanifest']);
 const NOMBRES_PROHIBIDOS = [/^\./, /\.md$/i, /rules/i, /\.env/i, /secret/i, /datos-privados/i, /\.map$/i, /\.json$/i];
@@ -16,7 +17,9 @@ const CONTENIDO_PROHIBIDO = [
   [/"private_key_id"\s*:/, 'cuenta de servicio de Google'],
 ];
 
-const raiz = new URL('..', import.meta.url).pathname;
+// fileURLToPath y no .pathname: en Windows .pathname da «/F:/Proyectos%20desarrollo…» (barra inicial y
+// espacios codificados) y la carpeta parece no existir.
+const raiz = fileURLToPath(new URL('..', import.meta.url));
 let fallos = 0;
 function recorrer(dir, base) {
   for (const nombre of readdirSync(dir)) {
