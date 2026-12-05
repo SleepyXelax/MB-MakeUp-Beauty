@@ -1,0 +1,29 @@
+{
+  "name": "@mb/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host",
+    "build": "astro build",
+    "preview": "astro preview --host",
+    "check": "astro check",
+    "check:datos": "node tools/comprobar-servicios.mjs"
+  },
+  "dependencies": {
+    "@astrojs/vue": "7.1.6",
+    "@fontsource/allura": "5.3.0",
+    "@fontsource/cormorant-garamond": "5.3.0",
+    "@fontsource/jost": "5.3.0",
+    "@kit/nucleo": "workspace:*",
+    "@mb/modelo": "workspace:*",
+    "astro": "7.4.14",
+    "firebase": "13.4.0",
+    "vue": "3.5.46"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "typescript": "5.9.3",
+    "vite": "8.4.1"
+  }
+}

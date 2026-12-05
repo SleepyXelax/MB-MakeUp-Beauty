@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import Formaciones from '../components/catalogo/Formaciones.vue';
+import { cursosEjemplo } from '../data/cursos';
+---
+
+<Base titulo="Formaciones" descripcion="Cursos de maquillaje y belleza presenciales, online y personalizados." actual="/formaciones/">
+  <div class="ancho pagina">
+    <h1>Formaciones</h1>
+    <p class="entradilla">Aprende con Mirian. Elige la modalidad que mejor te encaje: cada curso indica su duración, su precio y todo lo que incluye.</p>
+    <Formaciones client:load semilla={cursosEjemplo} />
+  </div>
+</Base>

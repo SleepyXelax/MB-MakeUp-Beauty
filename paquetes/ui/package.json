@@ -1,0 +1,19 @@
+{
+  "name": "@kit/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Estilos base, tema claro/oscuro y componentes Vue reutilizables.",
+  "type": "module",
+  "exports": {
+    "./base.css": "./src/base.css",
+    "./tema": "./src/tema.ts",
+    "./CatalogoFiltrable.vue": "./src/componentes/CatalogoFiltrable.vue",
+    "./SelectorTema.vue": "./src/componentes/SelectorTema.vue"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "vue": "^3.5.46"
+  }
+}

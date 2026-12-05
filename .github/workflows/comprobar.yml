@@ -1,0 +1,41 @@
+name: Comprobar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      # Java para los emuladores de Firebase (pruebas de reglas)
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: pnpm install --frozen-lockfile
+      - name: Lint (incluye reglas anti-XSS)
+        run: pnpm lint
+      - name: Tipos
+        run: pnpm check
+      - name: Pruebas
+        run: pnpm test
+      - name: Reglas de Firestore (emulador)
+        run: pnpm test:reglas
+      - name: Compilación
+        run: pnpm build
+      - name: Revisión de lo publicable
+        run: pnpm comprobar-dist
+      - name: Datos del libro de servicios
+        run: pnpm --filter @mb/web check:datos

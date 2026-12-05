@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { negocio } from '../data/negocio';
+---
+
+<Base titulo="Privacidad" descripcion="Cómo tratamos tus datos." actual="/privacidad/">
+  <div class="ancho pagina texto">
+    <h1>Privacidad</h1>
+    <p class="aviso">Borrador provisional: el texto legal definitivo debe revisarlo el negocio antes de publicar la web.</p>
+    <h2>Quién trata tus datos</h2>
+    <p>{negocio.nombre} ({negocio.direccion}).</p>
+    <h2>Qué datos y para qué</h2>
+    <ul>
+      <li>Nombre, apellidos, teléfono y, si lo das, correo: para gestionar tus citas y compras y contactarte.</li>
+      <li>
+        Alergias conocidas: solo con tu consentimiento expreso y para atenderte con seguridad. Es un dato de salud; solo lo ve la
+        profesional y puedes retirarlo cuando quieras.
+      </li>
+      <li>Fotos de tus tratamientos (si tienes cuenta): solo las ves tú y la profesional.</li>
+      <li>Pagos: los hace SumUp. Nosotros no vemos ni guardamos los datos de tu tarjeta.</li>
+    </ul>
+    <h2>Tus derechos</h2>
+    <p>
+      Puedes pedir ver, corregir o borrar tus datos escribiendo por <a href={negocio.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      o al {negocio.telefono}. También puedes reclamar ante la Agencia Española de Protección de Datos.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .texto { max-width: 44rem; }
+  h2 { margin-top: 1.5rem; font-size: 1.5rem; }
+</style>

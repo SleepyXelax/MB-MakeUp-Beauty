@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "mbmakeupandbeauty-737b2",
+    "produccion": "mbmakeupandbeauty-737b2",
+    "pruebas": "PENDIENTE-proyecto-de-pruebas"
+  }
+}

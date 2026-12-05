@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PanelAdmin from '../components/admin/PanelAdmin.vue';
+import datos from '../data/servicios.json';
+import { cursosEjemplo } from '../data/cursos';
+import { productosEjemplo } from '../data/productos';
+import type { CatalogoServicios } from '@mb/modelo';
+---
+
+<Base titulo="Administración" descripcion="Panel de administración." actual="/admin/" privada>
+  <div class="ancho pagina">
+    <h1>Administración</h1>
+    <PanelAdmin client:only="vue" servicios={datos as CatalogoServicios} cursos={cursosEjemplo} productos={productosEjemplo} />
+  </div>
+</Base>

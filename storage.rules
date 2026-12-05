@@ -1,0 +1,24 @@
+rules_version = '2';
+
+// Fotos: las de tratamientos son privadas de cada clienta; las del catálogo, públicas.
+// Solo la administración sube fotos, siempre imágenes y de menos de 8 MB.
+service firebase.storage {
+  match /b/{bucket}/o {
+    function esAdmin() { return request.auth != null && request.auth.token.admin == true; }
+    function imagenValida() {
+      return request.resource.contentType.matches('image/(webp|jpeg|png|avif)') && request.resource.size < 8 * 1024 * 1024;
+    }
+
+    match /tratamientos/{uid}/{archivo} {
+      allow read: if (request.auth != null && request.auth.uid == uid) || esAdmin();
+      allow write: if esAdmin() && (request.resource == null || imagenValida());
+    }
+    match /catalogo/{ruta=**} {
+      allow read: if true;
+      allow write: if esAdmin() && (request.resource == null || imagenValida());
+    }
+    match /{todo=**} {
+      allow read, write: if false;
+    }
+  }
+}
