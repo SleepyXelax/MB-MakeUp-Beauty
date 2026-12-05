@@ -48,11 +48,12 @@ pnpm comprobar        # lint, tipos, pruebas, compilación y revisión de lo pub
 pnpm test:reglas      # reglas de Firestore con el emulador
 ```
 
-Sin configuración, la web funciona en **modo demostración**: catálogo de ejemplo, cuenta y panel con datos
-ficticios, y sin pagos. Para conectarla de verdad:
+La web ya está conectada al proyecto de Firebase `mbmakeupandbeauty-737b2` (`web/src/lib/firebase.ts` y
+`.firebaserc`). Con `PUBLIC_FIREBASE_DESACTIVADO=true` en `web/.env` funciona en **modo demostración** (datos
+ficticios, sin cuentas ni pagos). Para que todo funcione:
 
-1. Proyecto de Firebase: `mb-makeupandbeauty` (ya en `.firebaserc`). Falta uno de pruebas (decisión 0002 del Kit).
-2. Copia `web/.env.ejemplo` a `web/.env` con la configuración web de Firebase.
+1. En la consola: plan Blaze, Authentication (correo/contraseña), Firestore y Storage en `europe-southwest1`.
+2. Publica reglas y functions (lo hace Sleepy): `firebase deploy --only firestore,storage,functions`.
 3. Copia `functions/.env.ejemplo` a `functions/.env.<id-del-proyecto>` con el código de comercio de SumUp.
 4. Guarda la clave de SumUp en Secret Manager: `firebase functions:secrets:set SUMUP_API_KEY` (lo hace Sleepy).
 5. Da el rol de administración: `node functions/scripts/hacer-admin.mjs correo@ejemplo.com`.

@@ -9,7 +9,7 @@ const emuladores = entorno.PUBLIC_USAR_EMULADORES === 'true' ? ' http://localhos
 
 export default defineConfig({
   // Cambiar por el dominio definitivo cuando se compre.
-  site: 'https://mb-makeupandbeauty.web.app',
+  site: 'https://mbmakeupandbeauty-737b2.web.app',
   trailingSlash: 'always',
   integrations: [vue()],
   // Sin resaltado de código (Shiki usa estilos en línea, incompatibles con la CSP); no hay Markdown con código.
