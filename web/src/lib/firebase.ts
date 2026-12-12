@@ -21,7 +21,6 @@ const REGION = 'europe-southwest1';
  * fuerza el «modo demostración» (datos ficticios, sin backend).
  */
 const PRODUCCION = {
-  apiKey: 'AIzaSyA_YbWQJeWJRuoF8O4ECyugcSgKshdq17k',
   authDomain: 'mbmakeupandbeauty-737b2.firebaseapp.com',
   projectId: 'mbmakeupandbeauty-737b2',
   storageBucket: 'mbmakeupandbeauty-737b2.firebasestorage.app',
